@@ -1,0 +1,47 @@
+.header__container {
+	display: flex;
+	justify-content: space-between;
+	padding-top: 12px;
+	padding-bottom: 12px;
+
+	.logo {
+		display: flex;
+		align-items: center;
+		text-decoration: none;
+		gap: 8px;
+		padding: 8px 20px;
+
+	}
+
+	.logo__title {
+		font-family: var(--font-family);
+		font-weight: 600;
+		font-size: 12px;
+		line-height: 130%;
+		letter-spacing: 0.05em;
+		text-transform: uppercase;
+		color: var(--dark);
+	}
+
+	.header__details {
+		display: flex;
+		align-items: center;
+
+		.header__list {
+			display: flex;
+			align-items: center;
+			gap: 36px;
+
+			.header__link {
+				font-family: var(--font-family);
+				font-weight: 600;
+				font-size: 12px;
+				line-height: 130%;
+				letter-spacing: 0.05em;
+				text-transform: uppercase;
+				text-decoration: none;
+				color: var(--dark);
+			}
+		}
+	}
+}

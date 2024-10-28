@@ -10,17 +10,10 @@
 	--static-white-20: rgba(255, 255, 255, 0.2);
 	--static-white-40: rgba(255, 255, 255, 0.4);
 
+	--container-width: 1398px;
+	--container-offset: 41px;
+
 	--font-family: "Montserrat", sans-serif;
-  --second-family: "Allura", sans-serif;
-  --third-family: "SF Pro", sans-serif;
+	--font-family-regular: "Montserrat-Regular", sans-serif;
+	--second-family: "Allura", sans-serif;
 }
-
-body {
-	background-color: red;
-}
-
-// Montserrat SemiBold
-// Montserrat Regular
-// Allura Regular
-// SF Pro Bold
-// SF Pro Regular
