@@ -43,8 +43,8 @@ p {
   --primary-10: rgba(255, 70, 70, 0.1);
   --static-white-20: rgba(255, 255, 255, 0.2);
   --static-white-40: rgba(255, 255, 255, 0.4);
-  --container-width: 1398px;
-  --container-offset: 41px;
+  --container-width: 1440px;
+  --container-offset: 82px;
   --font-family: "Montserrat", sans-serif;
   --font-family-regular: "Montserrat-Regular", sans-serif;
   --second-family: "Allura", sans-serif;
@@ -85,6 +85,12 @@ p {
   justify-content: space-between;
   padding-top: 12px;
   padding-bottom: 12px;
+  font-family: var(--font-family);
+  font-weight: 600;
+  font-size: 12px;
+  line-height: 130%;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
 }
 .header__container .logo {
   display: flex;
@@ -94,32 +100,27 @@ p {
   padding: 8px 20px;
 }
 .header__container .logo__title {
-  font-family: var(--font-family);
-  font-weight: 600;
-  font-size: 12px;
-  line-height: 130%;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
   color: var(--dark);
 }
-.header__container .header__details {
+.header__container .nav {
   display: flex;
   align-items: center;
 }
-.header__container .header__details .header__list {
+.header__container .nav__list {
   display: flex;
   align-items: center;
-  gap: 36px;
+  gap: 8px;
 }
-.header__container .header__details .header__list .header__link {
-  font-family: var(--font-family);
-  font-weight: 600;
-  font-size: 12px;
-  line-height: 130%;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
+.header__container .nav__link {
   text-decoration: none;
   color: var(--dark);
+  padding: 12px 20px;
+  border-radius: 12px;
+  transition: 0.3s ease;
+}
+.header__container .nav__link:hover {
+  background: var(--primary-10);
+  color: var(--primary);
 }
 
 /*# sourceMappingURL=styles.css.map */

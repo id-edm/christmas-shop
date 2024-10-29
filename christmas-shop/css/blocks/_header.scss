@@ -3,6 +3,12 @@
 	justify-content: space-between;
 	padding-top: 12px;
 	padding-bottom: 12px;
+	font-family: var(--font-family);
+	font-weight: 600;
+	font-size: 12px;
+	line-height: 130%;
+	letter-spacing: 0.05em;
+	text-transform: uppercase;
 
 	.logo {
 		display: flex;
@@ -11,36 +17,31 @@
 		gap: 8px;
 		padding: 8px 20px;
 
+		&__title {
+			color: var(--dark);
+		}
 	}
 
-	.logo__title {
-		font-family: var(--font-family);
-		font-weight: 600;
-		font-size: 12px;
-		line-height: 130%;
-		letter-spacing: 0.05em;
-		text-transform: uppercase;
-		color: var(--dark);
-	}
-
-	.header__details {
+	.nav {
 		display: flex;
 		align-items: center;
 
-		.header__list {
+		&__list {
 			display: flex;
 			align-items: center;
-			gap: 36px;
+			gap: 8px;
+		}
 
-			.header__link {
-				font-family: var(--font-family);
-				font-weight: 600;
-				font-size: 12px;
-				line-height: 130%;
-				letter-spacing: 0.05em;
-				text-transform: uppercase;
-				text-decoration: none;
-				color: var(--dark);
+		&__link {
+			text-decoration: none;
+			color: var(--dark);
+			padding: 12px 20px;
+			border-radius: 12px;
+			transition: 0.3s ease;
+
+			&:hover {
+				background: var(--primary-10);
+				color: var(--primary);
 			}
 		}
 	}
