@@ -41,6 +41,11 @@ p {
 	font-family: var(--font-family);
 }
 
+.main {
+  background-color: var(--primary);
+  border-radius: 20px;
+}
+
 .container {
 	margin: 0 auto;
 	padding: 0 var(--container-offset);

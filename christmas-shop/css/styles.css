@@ -41,6 +41,11 @@ p {
   font-family: var(--font-family);
 }
 
+.main {
+  background-color: var(--primary);
+  border-radius: 20px;
+}
+
 .container {
   margin: 0 auto;
   padding: 0 var(--container-offset);
@@ -142,11 +147,9 @@ p {
   display: flex;
   justify-content: center;
   align-items: center;
-  border-radius: 20px 20px 0 0;
   padding: 60px 8px;
   width: 100%;
   height: 524px;
-  background-color: var(--primary);
   background-image: url("../img/bg-ball.png"), url("../img/bg-snow.png");
   background-size: cover;
   background-position: center;
@@ -162,7 +165,8 @@ p {
   height: 404px;
   max-width: 460px;
 }
-.hero .title {
+
+.title {
   font-family: var(--second-family);
   font-weight: 300;
   font-size: 24px;
@@ -171,7 +175,8 @@ p {
   text-align: center;
   color: var(--static-white);
 }
-.hero .subtitle {
+
+.subtitle {
   font-family: var(--font-family);
   font-weight: 600;
   font-size: 32px;
@@ -180,6 +185,62 @@ p {
   text-transform: uppercase;
   text-align: center;
   color: var(--static-white);
+}
+
+.about {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 82px;
+  background-image: url("../img/bg-snow.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.about__content {
+  display: flex;
+  border-radius: 20px;
+  width: 1276px;
+  height: 528px;
+  max-width: 1276px;
+  background: var(--static-white);
+}
+.about__image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.about__img {
+  display: block;
+  border-radius: 20px;
+}
+.about__description {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  padding: 100px 152px 100px 60px;
+  gap: 20px;
+  max-width: 658px;
+  height: 528px;
+}
+.about__title {
+  color: var(--primary);
+  text-align: start;
+}
+.about__subtitle {
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 145%;
+  letter-spacing: 0.16em;
+  color: var(--dark);
+  text-align: start;
+}
+.about__text {
+  font-family: var(--font-family-regular);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 145%;
+  color: var(--dark);
 }
 
 /*# sourceMappingURL=styles.css.map */
