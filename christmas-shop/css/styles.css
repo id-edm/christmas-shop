@@ -10,6 +10,11 @@ p {
   padding: 0;
 }
 
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
 .reset-list {
   margin: 0;
   padding: 0;
@@ -512,6 +517,119 @@ p {
   text-transform: uppercase;
   text-align: center;
   color: var(--static-white);
+}
+
+.footer__content {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  gap: 60px;
+  padding: 60px 82px;
+}
+
+.footer__content-top {
+  display: flex;
+}
+
+.footer__contacts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.contacts__card {
+  width: 417px;
+  flex: 1 1 350px;
+  max-width: 100%;
+  min-width: 200px;
+  display: flex;
+  cursor: pointer;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 20px;
+  border-radius: 20px;
+  background: var(--content-background);
+}
+.contacts__card:hover .contacts__card-action,
+.contacts__card:hover .contacts__card-text {
+  color: var(--primary);
+}
+
+.contacts__card-action {
+  font-family: var(--font-family);
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 152%;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  text-align: center;
+  color: var(--dark);
+  transition: color 0.3s ease;
+}
+
+.contacts__card-text {
+  font-family: var(--font-family);
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 152%;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-align: center;
+  color: var(--dark);
+  transition: color 0.3s ease;
+}
+
+.footer__content-bottom {
+  display: flex;
+  justify-content: center;
+}
+
+.socials {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+}
+
+.socials__icon {
+  display: flex;
+  gap: 8px;
+}
+
+.social__link {
+  stroke: #181C29;
+  padding: 10px 10px 0 10px;
+  transition: stroke 0.3s ease, transform 0.3s ease;
+}
+.social__link:hover {
+  transform: scale(1.25);
+  stroke: var(--primary);
+}
+
+.copyright {
+  font-family: var(--font-family-regular);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 148%;
+  text-align: center;
+  color: var(--dark);
+}
+
+.rs-school {
+  font-family: var(--second-family);
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0.05em;
+  text-align: center;
+  color: var(--dark);
+  transition: color 0.3s ease;
+}
+.rs-school:hover {
+  color: var(--primary);
 }
 
 /*# sourceMappingURL=styles.css.map */
