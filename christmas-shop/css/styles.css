@@ -423,4 +423,87 @@ p {
   color: var(--dark);
 }
 
+.cta {
+  background-image: url("../img/bg-forest.png"), url("../img/bg-snow.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 668px;
+}
+
+.cta__content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 20px;
+  padding: 60px 82px;
+}
+
+.cta__description {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 120px 0px;
+  max-width: 426px;
+  gap: 20px;
+}
+
+.cta__countdown-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.cta__countdown {
+  display: flex;
+  justify-content: center;
+  border-radius: 20px;
+  padding: 8px 12px 12px 12px;
+  background: var(--static-white-40);
+}
+
+.cta__countdown-item {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  position: relative;
+  width: 80px;
+  height: 52px;
+}
+
+.cta__countdown-item:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  right: 0px;
+  top: 50%;
+  transform: translateY(-50%);
+  height: 20px;
+  width: 1px;
+  background-color: var(--static-white-40);
+}
+
+.countdown__number {
+  font-family: var(--font-family);
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 152%;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  text-align: center;
+  color: var(--static-white);
+}
+
+.countdown__text {
+  font-family: var(--font-family);
+  font-weight: 600;
+  font-size: 12px;
+  line-height: 130%;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  text-align: center;
+  color: var(--static-white);
+}
+
 /*# sourceMappingURL=styles.css.map */
