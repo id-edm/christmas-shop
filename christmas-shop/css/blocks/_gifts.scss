@@ -1,0 +1,72 @@
+.gifts {
+	background-image: url("../img/bg-snow.png");
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+}
+
+.gifts__content {
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+	padding: 60px 82px;
+}
+
+.gifts__description {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	gap: 12px;
+}
+
+.gifts__card-inner {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: 12px;
+	height: 342px;
+}
+
+.gifts__card {
+	display: flex;
+	flex-wrap: wrap;
+	flex-direction: column;
+	border-radius: 20px;
+	background: var(--content-background);
+}
+
+.image {
+	width: 100%;
+	height: auto;
+}
+
+.gifts__text {
+	display: flex;
+	flex-direction: column;
+	border-radius: 20px;
+	padding: 20px;
+	gap: 8px;
+	height: 112px;
+	background: var(--static-white);
+}
+
+.gifts__content-сategory {
+	font-family: var(--font-family);
+	font-weight: 600;
+	font-size: 12px;
+	line-height: 130%;
+	letter-spacing: 0.05em;
+	text-transform: uppercase;
+	color: var(--tag-purple);
+}
+
+.gifts__content-title {
+	font-family: var(--font-family);
+	font-weight: 600;
+	font-size: 16px;
+	line-height: 152%;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	color: var(--dark);
+}
