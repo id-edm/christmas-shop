@@ -212,28 +212,36 @@ p {
 .about__content {
   display: flex;
   border-radius: 20px;
-  width: 1276px;
-  height: 528px;
-  max-width: 1276px;
+  flex-wrap: wrap;
+  width: 100%;
   background: var(--static-white);
 }
 .about__image {
   display: flex;
   justify-content: center;
   align-items: center;
+  flex: 1;
+  max-width: 638px;
+  border-radius: 20px;
+  overflow-x: hidden;
 }
 .about__img {
   display: block;
-  border-radius: 20px;
 }
 .about__description {
   display: flex;
   justify-content: center;
+  align-items: flex-start;
   flex-direction: column;
-  padding: 100px 152px 100px 60px;
+  flex: 1;
+}
+.about .about__description-item {
+  display: flex;
+  flex-direction: column;
+  max-width: 540px;
+  padding-left: 60px;
+  padding-right: 60px;
   gap: 20px;
-  max-width: 658px;
-  height: 528px;
 }
 .about__title {
   color: var(--primary);
@@ -251,7 +259,7 @@ p {
   font-family: var(--font-family-regular);
   font-weight: 400;
   font-size: 16px;
-  line-height: 145%;
+  line-height: 148%;
   color: var(--dark);
 }
 
