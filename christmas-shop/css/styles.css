@@ -403,7 +403,7 @@ a {
   flex-direction: column;
   border-radius: 20px;
   background: var(--content-background);
-  transition: 0.3s ease, transform 0.3s ease;
+  transition: 0.3s ease, transform 0.15s ease-out;
   cursor: pointer;
 }
 .gifts__card:hover {
