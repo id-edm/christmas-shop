@@ -1,8 +1,17 @@
 .gifts {
+	background-repeat: no-repeat;
+	background-position: center;
+}
+
+.page-home-bg {
 	background-image: url("../img/bg-snow.png");
 	background-size: cover;
-	background-position: center;
-	background-repeat: no-repeat;
+	
+}
+
+.page-gifts-bg {
+	background: url("../img/bg-garland.png");
+	background-size: contain;
 }
 
 .gifts__content {
