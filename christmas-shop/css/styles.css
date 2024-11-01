@@ -74,9 +74,6 @@ a {
   --dark: #181c29;
   --static-white: #fff;
   --content-background: #ecf3f8;
-  --tag-purple: #4361ff;
-  --tag-pink: #ff43f7;
-  --tag-green: #06a44f;
   --primary-10: rgba(255, 70, 70, 0.1);
   --static-white-20: rgba(255, 255, 255, 0.2);
   --static-white-40: rgba(255, 255, 255, 0.4);
@@ -387,22 +384,39 @@ a {
 
 .gifts__card-inner {
   display: flex;
+  flex-wrap: wrap;
   justify-content: center;
-  align-items: center;
   gap: 12px;
-  height: 342px;
 }
 
 .gifts__card {
+  width: 310px;
+  flex: 1 1 260px;
+  max-width: 100%;
+  min-width: 200px;
   display: flex;
-  flex-wrap: wrap;
   flex-direction: column;
   border-radius: 20px;
   background: var(--content-background);
+  transition: 0.3s ease, transform 0.3s ease;
+  cursor: pointer;
+}
+.gifts__card:hover {
+  transform: scale(1.01);
+}
+.gifts__card:hover .gifts__content-title {
+  color: var(--primary);
+}
+
+.gifts__card-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 .image {
-  width: 100%;
+  display: block;
+  width: 310px;
   height: auto;
 }
 
@@ -434,6 +448,7 @@ a {
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--dark);
+  transition: color 0.3s ease;
 }
 
 .cta {
