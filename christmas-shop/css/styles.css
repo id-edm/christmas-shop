@@ -1,4 +1,8 @@
 @charset "UTF-8";
+html {
+  scroll-behavior: smooth;
+}
+
 h1,
 h2,
 h3,
@@ -13,6 +17,13 @@ p {
 a {
   text-decoration: none;
   color: inherit;
+}
+
+.disabled * {
+  pointer-events: none; /* Отключает события мыши для всех дочерних элементов */
+  pointer-events: none;
+  background: var(--primary-10);
+  color: var(--primary);
 }
 
 .reset-list {
@@ -158,6 +169,11 @@ a {
   transition: 0.3s ease;
 }
 .header__container .nav__link:hover {
+  background: var(--primary-10);
+  color: var(--primary);
+}
+.header__container .nav .disable {
+  cursor: not-allowed;
   background: var(--primary-10);
   color: var(--primary);
 }

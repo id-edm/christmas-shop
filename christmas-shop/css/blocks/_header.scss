@@ -44,5 +44,11 @@
 				color: var(--primary);
 			}
 		}
+
+		.disable {
+			cursor: not-allowed;
+			background: var(--primary-10);
+			color: var(--primary);
+		}
 	}
 }
