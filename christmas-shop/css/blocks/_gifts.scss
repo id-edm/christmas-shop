@@ -6,12 +6,15 @@
 .page-home-bg {
 	background-image: url("../img/bg-snow.png");
 	background-size: cover;
-	
+	background-repeat: no-repeat;
+	background-position: center;
 }
 
 .page-gifts-bg {
 	background: url("../img/bg-garland.png");
 	background-size: contain;
+	background-repeat: no-repeat;
+	background-position: center top;
 }
 
 .gifts__content {
@@ -27,6 +30,35 @@
 	justify-content: center;
 	align-items: center;
 	gap: 12px;
+}
+
+.tabs {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: 8px;
+}
+
+.tabs__title {
+	font-family: var(--font-family);
+	font-weight: 600;
+	font-size: 12px;
+	line-height: 130%;
+	letter-spacing: 0.05em;
+	text-transform: uppercase;
+	color: var(--static-white);
+	border-radius: 12px;
+	padding: 12px 20px;
+	transition: 0.3s ease;
+
+	&:hover {
+		background: var(--static-white-20);
+	}
+}
+
+.active {
+	background: var(--static-white-20);
+	cursor:not-allowed;
 }
 
 .gifts__card-inner {
