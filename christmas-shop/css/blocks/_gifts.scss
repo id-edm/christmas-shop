@@ -39,6 +39,10 @@
 	gap: 8px;
 }
 
+input[type="radio"] {
+  display: none;
+}
+
 .tabs__title {
 	font-family: var(--font-family);
 	font-weight: 600;
@@ -53,12 +57,13 @@
 
 	&:hover {
 		background: var(--static-white-20);
+		cursor: pointer;
 	}
 }
 
-.active {
-	background: var(--static-white-20);
-	cursor:not-allowed;
+input[type="radio"]:checked + label {
+  background-color:  var(--static-white-20);
+	cursor: not-allowed;
 }
 
 .gifts__card-inner {
