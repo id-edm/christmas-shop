@@ -1,0 +1,96 @@
+@media (max-width: 1050px) {
+	:root {
+		--container-offset: 8px;
+	}
+
+	.about {
+		padding: 60px 8px;
+	}
+
+	.slider__track {
+		padding: 0 0 0 8px;
+	}
+
+	.wrapper__btn {
+		padding-right: 8px;
+	}
+
+	.gifts__content {
+		padding: 60px 68px;
+	}
+
+	.footer__content {
+		padding: 60px 8px;
+	}
+
+	.footer__contacts {
+		gap: 10px;
+	}
+
+	.socials {
+		gap: 13px;
+	}
+}
+
+@media (hover: hover) and (pointer: fine) {
+	.nav {
+		&__link {
+			&:hover {
+				background: var(--primary-10);
+				color: var(--primary);
+			}
+		}
+	}
+
+	.gifts__card {
+		&:hover {
+			transform: scale(1.01);
+
+			.gifts__content-title {
+				color: var(--primary);
+			}
+		}
+	}
+
+	.slider__btn-next:hover {
+		stroke: var(--primary);
+		background-color: var(--static-white);
+	}
+
+	.tabs__title {
+		&:hover {
+			background: var(--static-white-20);
+			cursor: pointer;
+		}
+	}
+
+	.contacts__card {
+		&:hover {
+
+			.contacts__card-action,
+			.contacts__card-text {
+				color: var(--primary);
+			}
+		}
+	}
+
+	.rs-school {
+		&:hover {
+			color: var(--primary);
+		}
+	}
+
+	.social__link {
+		&:hover {
+			transform: scale(1.25);
+			stroke: var(--primary);
+		}
+	}
+
+	.gifts__link {
+		&:hover {
+			background: var(--static-white);
+			color: var(--dark);
+		}
+	}
+}

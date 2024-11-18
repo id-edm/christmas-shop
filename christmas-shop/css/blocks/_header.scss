@@ -38,17 +38,12 @@
 			padding: 12px 20px;
 			border-radius: 12px;
 			transition: 0.3s ease;
-
-			&:hover {
-				background: var(--primary-10);
-				color: var(--primary);
-			}
 		}
+	}
 
-		.disable {
-			cursor: not-allowed;
-			background: var(--primary-10);
-			color: var(--primary);
-		}
+	.disable {
+		cursor: not-allowed;
+		background: var(--primary-10);
+		color: var(--primary);
 	}
 }

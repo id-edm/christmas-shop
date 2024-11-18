@@ -54,11 +54,6 @@ input[type="radio"] {
 	border-radius: 12px;
 	padding: 12px 20px;
 	transition: 0.3s ease;
-
-	&:hover {
-		background: var(--static-white-20);
-		cursor: pointer;
-	}
 }
 
 input[type="radio"]:checked + label {
@@ -84,13 +79,6 @@ input[type="radio"]:checked + label {
 	background: var(--content-background);
 	transition: 0.3s ease, transform 0.15s ease-out;
 	cursor: pointer;
-
-	&:hover {
-		transform: scale(1.01);
-		.gifts__content-title {
-			color: var(--primary);
-		}
-	}
 }
 
 .gifts__card-image {

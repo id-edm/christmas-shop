@@ -52,11 +52,6 @@ a {
 	text-align: center;
 	color: var(--static-white);
 	transition: 0.2s ease-in-out;
-
-	&:hover {
-		background: var(--static-white);
-		color: var(--dark);
-	}
 }
 
 .body {

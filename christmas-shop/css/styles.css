@@ -54,10 +54,6 @@ a {
   color: var(--static-white);
   transition: 0.2s ease-in-out;
 }
-.gifts__link:hover {
-  background: var(--static-white);
-  color: var(--dark);
-}
 
 .body {
   font-family: var(--font-family);
@@ -168,11 +164,7 @@ a {
   border-radius: 12px;
   transition: 0.3s ease;
 }
-.header__container .nav__link:hover {
-  background: var(--primary-10);
-  color: var(--primary);
-}
-.header__container .nav .disable {
+.header__container .disable {
   cursor: not-allowed;
   background: var(--primary-10);
   color: var(--primary);
@@ -273,7 +265,7 @@ a {
 .about__subtitle {
   font-weight: 600;
   font-size: 24px;
-  line-height: 145%;
+  line-height: 149%;
   letter-spacing: 0.16em;
   color: var(--dark);
   text-align: start;
@@ -369,11 +361,6 @@ a {
   border: 1px solid var(--static-white);
 }
 
-.slider__btn-next:hover {
-  stroke: var(--primary);
-  background-color: var(--static-white);
-}
-
 .wrapper__btn {
   display: flex;
   padding-right: 82px;
@@ -438,10 +425,6 @@ input[type=radio] {
   padding: 12px 20px;
   transition: 0.3s ease;
 }
-.tabs__title:hover {
-  background: var(--static-white-20);
-  cursor: pointer;
-}
 
 input[type=radio]:checked + label {
   background-color: var(--static-white-20);
@@ -466,12 +449,6 @@ input[type=radio]:checked + label {
   background: var(--content-background);
   transition: 0.3s ease, transform 0.15s ease-out;
   cursor: pointer;
-}
-.gifts__card:hover {
-  transform: scale(1.01);
-}
-.gifts__card:hover .gifts__content-title {
-  color: var(--primary);
 }
 
 .gifts__card-image {
@@ -620,7 +597,7 @@ input[type=radio]:checked + label {
 
 .contacts__card {
   width: 417px;
-  flex: 1 1 350px;
+  flex: 1 1 375px;
   max-width: 100%;
   min-width: 200px;
   display: flex;
@@ -632,10 +609,6 @@ input[type=radio]:checked + label {
   padding: 20px;
   border-radius: 20px;
   background: var(--content-background);
-}
-.contacts__card:hover .contacts__card-action,
-.contacts__card:hover .contacts__card-text {
-  color: var(--primary);
 }
 
 .contacts__card-action {
@@ -685,10 +658,6 @@ input[type=radio]:checked + label {
   padding: 10px 10px 0 10px;
   transition: stroke 0.3s ease, transform 0.3s ease;
 }
-.social__link:hover {
-  transform: scale(1.25);
-  stroke: var(--primary);
-}
 
 .copyright {
   font-family: var(--font-family-regular);
@@ -709,8 +678,67 @@ input[type=radio]:checked + label {
   color: var(--dark);
   transition: color 0.3s ease;
 }
-.rs-school:hover {
-  color: var(--primary);
+
+@media (max-width: 1050px) {
+  :root {
+    --container-offset: 8px;
+  }
+  .about {
+    padding: 60px 8px;
+  }
+  .slider__track {
+    padding: 0 0 0 8px;
+  }
+  .wrapper__btn {
+    padding-right: 8px;
+  }
+  .gifts__content {
+    padding: 60px 68px;
+  }
+  .footer__content {
+    padding: 60px 8px;
+  }
+  .footer__contacts {
+    gap: 10px;
+  }
+  .socials {
+    gap: 13px;
+  }
+}
+@media (hover: hover) and (pointer: fine) {
+  .nav__link:hover {
+    background: var(--primary-10);
+    color: var(--primary);
+  }
+  .gifts__card:hover {
+    transform: scale(1.01);
+  }
+  .gifts__card:hover .gifts__content-title {
+    color: var(--primary);
+  }
+  .slider__btn-next:hover {
+    stroke: var(--primary);
+    background-color: var(--static-white);
+  }
+  .tabs__title:hover {
+    background: var(--static-white-20);
+    cursor: pointer;
+  }
+  .contacts__card:hover .contacts__card-action,
+  .contacts__card:hover .contacts__card-text {
+    color: var(--primary);
+  }
+  .rs-school:hover {
+    color: var(--primary);
+  }
+  .social__link:hover {
+    transform: scale(1.25);
+    stroke: var(--primary);
+  }
+  .gifts__link:hover {
+    background: var(--static-white);
+    color: var(--dark);
+  }
 }
 
 /*# sourceMappingURL=styles.css.map */

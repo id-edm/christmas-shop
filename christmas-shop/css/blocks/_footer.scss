@@ -18,7 +18,7 @@
 
 .contacts__card {
 	width: 417px;
-	flex: 1 1 350px;
+	flex: 1 1 375px;
 	max-width: 100%;
 	min-width: 200px;
 	display: flex;
@@ -30,14 +30,6 @@
 	padding: 20px;
 	border-radius: 20px;
 	background: var(--content-background);
-	 
-	&:hover {
-    .contacts__card-action,
-    .contacts__card-text {
-      color: var(--primary);
-    }
-  }
-
 }
 
 .contacts__card-action {
@@ -86,10 +78,6 @@
 	stroke:#181C29;
 	padding: 10px 10px 0 10px;
 	transition: stroke 0.3s ease, transform 0.3s ease;
-		&:hover {
-			transform: scale(1.25);
-			stroke: var(--primary);
-		}
 }
 
 .copyright {
@@ -110,8 +98,4 @@
 	text-align: center;
 	color: var(--dark);
 	transition: color 0.3s ease;
-		
-		&:hover {
-			color: var(--primary);
-		}
 }

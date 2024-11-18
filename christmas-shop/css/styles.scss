@@ -1,4 +1,12 @@
+@use "./settings";
+@use "./variables";
+@use "./fonts";
 
-@import "./settings", "./variables", "./fonts";
-
-@import "./blocks/header", "./blocks/hero", "./blocks/about", "./blocks/slider", "./blocks/gifts",  "./blocks/cta", "./blocks/footer" ;
+@use "./blocks/header";
+@use "./blocks/hero";
+@use "./blocks/about";
+@use "./blocks/slider";
+@use "./blocks/gifts";
+@use "./blocks/cta";
+@use "./blocks/footer";
+@use "./blocks/media-queries";
