@@ -502,6 +502,7 @@ input[type=radio] {
   line-height: 130%;
   letter-spacing: 0.05em;
   text-transform: uppercase;
+  white-space: nowrap;
   color: var(--static-white);
   border-radius: 12px;
   padding: 12px 20px;
@@ -810,17 +811,23 @@ input[type=radio]:checked + label {
     padding: 60px 8px;
   }
 }
-@media (max-width: 380px) {
-  .gifts__content {
-    padding: 60px 15px;
-  }
-}
 @media (max-width: 450px) {
   .hero {
     height: 572px;
   }
   .cta__description {
     max-width: 365px;
+  }
+  .tabs__title {
+    padding: 12px 8px;
+  }
+}
+@media (max-width: 380px) {
+  .gifts__content {
+    padding: 60px 15px;
+  }
+  .tabs {
+    gap: 0;
   }
 }
 @media (hover: hover) and (pointer: fine) {

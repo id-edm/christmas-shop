@@ -50,6 +50,7 @@ input[type="radio"] {
 	line-height: 130%;
 	letter-spacing: 0.05em;
 	text-transform: uppercase;
+	white-space: nowrap;
 	color: var(--static-white);
 	border-radius: 12px;
 	padding: 12px 20px;

@@ -63,12 +63,6 @@
 	}
 }
 
-@media (max-width:380px) {
-	.gifts__content {
-		padding: 60px 15px;
-	}
-}
-
 @media (max-width: 450px) {
 
 	.hero {
@@ -77,6 +71,20 @@
 
 	.cta__description {
 		max-width: 365px;
+	}
+
+	.tabs__title {
+		padding: 12px 8px;
+	}
+}
+
+@media (max-width:380px) {
+	.gifts__content {
+		padding: 60px 15px;
+	}
+
+	.tabs {
+		gap: 0;
 	}
 }
 
