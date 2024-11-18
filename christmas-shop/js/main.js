@@ -3,3 +3,7 @@ document.querySelectorAll(".gifts__card").forEach(card => {
 	const category = card.querySelector(".gifts__content-category");
   category.style.color = color;
 })
+
+
+import { initBurger } from "./burger.js"
+initBurger()

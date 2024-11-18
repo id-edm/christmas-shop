@@ -1,0 +1,24 @@
+function initBurger() {
+	const body = document.body
+	const menuBtn = document.querySelector(".burger__btn");
+	const menuMobile = document.querySelector(".nav__list");
+	const navItem = menuMobile.querySelectorAll(".nav__item");
+
+	function toggleClassesBurger() {
+		body.classList.toggle("scroll--stop");
+		menuBtn.classList.toggle("burger--transform");
+		menuMobile.classList.toggle("burger--open");
+	}
+
+	menuBtn.addEventListener("click", () => {
+		toggleClassesBurger()
+	})
+
+	navItem.forEach(element => {
+		element.addEventListener("click", () => {
+			toggleClassesBurger()
+		})
+	})
+};
+
+export { initBurger };

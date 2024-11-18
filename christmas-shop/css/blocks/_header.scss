@@ -21,29 +21,35 @@
 			color: var(--dark);
 		}
 	}
+}
 
-	.nav {
+.nav {
+	display: flex;
+	align-items: center;
+
+	&__list {
 		display: flex;
 		align-items: center;
-
-		&__list {
-			display: flex;
-			align-items: center;
-			gap: 8px;
-		}
-
-		&__link {
-			text-decoration: none;
-			color: var(--dark);
-			padding: 12px 20px;
-			border-radius: 12px;
-			transition: 0.3s ease;
-		}
+		gap: 8px;
 	}
 
-	.disable {
-		cursor: not-allowed;
-		background: var(--primary-10);
-		color: var(--primary);
+	&__item {
+		display: flex;
+		align-items: center;
+		gap: 8px;
 	}
+
+	&__link {
+		text-decoration: none;
+		color: var(--dark);
+		padding: 12px 20px;
+		border-radius: 12px;
+		transition: 0.3s ease;
+	}
+}
+
+.disable {
+	cursor: not-allowed;
+	background: var(--primary-10);
+	color: var(--primary);
 }

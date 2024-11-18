@@ -32,6 +32,12 @@
 	}
 }
 
+@media (max-width: 660px) {
+	.about__content {
+		flex-direction: column;
+	}
+}
+
 @media (hover: hover) and (pointer: fine) {
 	.nav {
 		&__link {
