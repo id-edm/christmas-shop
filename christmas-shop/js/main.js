@@ -5,5 +5,5 @@ document.querySelectorAll(".gifts__card").forEach(card => {
 })
 
 
-import { initBurger } from "./burger.js"
-initBurger()
+// import { initBurger } from "./burger.js"
+// initBurger()

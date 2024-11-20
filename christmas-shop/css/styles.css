@@ -801,6 +801,9 @@ input[type=radio]:checked + label {
   .gifts__card-inner {
     padding: 0 20px;
   }
+  .tabs__title {
+    padding: 12px 8px;
+  }
   .contacts__card {
     width: 365px;
   }
@@ -817,9 +820,6 @@ input[type=radio]:checked + label {
   }
   .cta__description {
     max-width: 365px;
-  }
-  .tabs__title {
-    padding: 12px 8px;
   }
 }
 @media (max-width: 380px) {
