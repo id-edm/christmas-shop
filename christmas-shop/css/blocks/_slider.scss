@@ -1,6 +1,7 @@
 .slider {
 	background-image: url("../img/bg-snow.png");
 	background-size: cover;
+	overflow: hidden;
 	background-position: center;
 	background-repeat: no-repeat;
 }
@@ -22,7 +23,6 @@
 
 .slider__track {
 	display: flex;
-	overflow: hidden;
 	gap: 20px;
 	padding: 0 0 0 82px ;
 }
@@ -70,17 +70,18 @@
 	width: 56px;
 	height: 56px;
 	stroke: var(--static-white);
+	background-color: var(--primary);
 	transition: background-color 0.3s, stroke 0.3s;
 
-	&-prev {
+	&:disabled {
 		border: 1px solid var(--static-white-40);
 		stroke: var(--static-white-40);
 		cursor: not-allowed;
-	}
 
-	&-next {
-		background-color: var(--primary);
-		border: 1px solid var(--static-white);
+		&:hover {
+			background-color: var(--primary);
+			stroke: var(--static-white-40);
+		}
 	}
 }
 

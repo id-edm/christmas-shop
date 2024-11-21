@@ -19,7 +19,6 @@ a {
 }
 
 .disabled * {
-  pointer-events: none; /* Отключает события мыши для всех дочерних элементов */
 	pointer-events: none;
 	background: var(--primary-10);
 	color: var(--primary);
