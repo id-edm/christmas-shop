@@ -130,4 +130,4 @@ if (window.location.pathname.includes("gifts.html")) {
   }
 }
 
-export { renderGiftCards, renderAllGiftCards }
+export { renderGiftCards, renderAllGiftCards, getCardData }
