@@ -1,8 +1,11 @@
+import { arrGiftsData } from "./arr-gifts.js"
+import { createModal } from "./modal.js"
+
 function getRandomCard(arr, size = arr.length) {
 	const shuffled = [...arr]
 	for (let i = shuffled.length - 1; i > 0; i--) {
-		const j = Math.floor(Math.random() * (i + 1))
-		;[shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]]
+		const j = Math.floor(Math.random() * (i + 1));
+		[shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]]
 	}
 	return shuffled.slice(0, size)
 }
@@ -19,14 +22,6 @@ const categoryData = {
 		color: "#ff43f7",
 		image: "/img/gift-for-harmony.png",
 	},
-}
-
-async function getCardData() {
-	const url =
-		"https://raw.githubusercontent.com/rolling-scopes-school/tasks/master/tasks/christmas-shop/gifts.json"
-	const response = await fetch(url)
-	const arrCard = await response.json()
-	return arrCard
 }
 
 function createGiftCard(data) {
@@ -64,9 +59,16 @@ function createGiftCard(data) {
 	return article
 }
 
-async function renderGiftCards() {
-	const arrCard = await getCardData()
-	const randomCards = getRandomCard(arrCard, 4)
+let isRendered = false
+
+let renderedCards = []
+
+function renderGiftCards(numberOfCards = arrGiftsData.length) {
+	if (isRendered) {
+		return
+	}
+
+	const randomCards = getRandomCard(arrGiftsData, numberOfCards)
 
 	const giftsContainer = document.querySelector(".gifts__card-inner")
 	giftsContainer.innerHTML = ""
@@ -74,30 +76,29 @@ async function renderGiftCards() {
 	randomCards.forEach(cardData => {
 		const giftCard = createGiftCard(cardData)
 		giftsContainer.appendChild(giftCard)
+
+		giftCard.addEventListener("click", () => {
+			createModal(cardData)
+		})
 	})
+
+	isRendered = true
+
+	renderedCards = randomCards
+	return renderedCards
 }
 
-renderGiftCards()
+const currentPath = window.location.pathname
 
-async function renderAllGiftCards() {
-	const arrCard = await getCardData()
-	const randomCards = getRandomCard(arrCard)
-
-	const giftsContainer = document.querySelector(".gifts__card-inner")
-	giftsContainer.innerHTML = ""
-
-	randomCards.forEach(cardData => {
-		const giftCard = createGiftCard(cardData)
-		giftsContainer.appendChild(giftCard)
-	})
+if (currentPath.endsWith("home.html")) {
+	renderedCards = renderGiftCards(4)
+} else if (currentPath.endsWith("gifts.html")) {
+	renderedCards = renderGiftCards()
+	setupTabsHandler()
 }
 
-renderAllGiftCards()
-
-async function renderGiftCardsCategory(selectedCategory) {
-	const arrCard = await getCardData()
-
-	const filteredCards = arrCard.filter(
+function renderGiftCardsCategory(selectedCategory) {
+	const filteredCards = arrGiftsData.filter(
 		card => card.category === selectedCategory
 	)
 	const randomCards = getRandomCard(filteredCards)
@@ -110,24 +111,24 @@ async function renderGiftCardsCategory(selectedCategory) {
 	})
 }
 
-if (window.location.pathname.includes("gifts.html")) {
-  const tabs = document.querySelector(".tabs");
+function setupTabsHandler() {
+	const tabs = document.querySelector(".tabs")
+	if (tabs) {
+		tabs.addEventListener("change", event => {
+			const selectedCategory = event.target.id
+			console.log("Selected category:", selectedCategory)
 
-  if (tabs) {
-    tabs.addEventListener("change", event => {
-      const selectedCategory = event.target.id;
-
-      if (selectedCategory === "all") {
-        renderAllGiftCards();
-      } else if (selectedCategory === "for-work") {
-        renderGiftCardsCategory("For Work");
-      } else if (selectedCategory === "for-health") {
-        renderGiftCardsCategory("For Health");
-      } else if (selectedCategory === "for-harmony") {
-        renderGiftCardsCategory("For Harmony");
-      }
-    });
-  }
+			if (selectedCategory === "all") {
+				renderGiftCards()
+			} else if (selectedCategory === "for-work") {
+				renderGiftCardsCategory("For Work")
+			} else if (selectedCategory === "for-health") {
+				renderGiftCardsCategory("For Health")
+			} else if (selectedCategory === "for-harmony") {
+				renderGiftCardsCategory("For Harmony")
+			}
+		})
+	}
 }
 
-export { renderGiftCards, renderAllGiftCards, getCardData }
+export { renderGiftCards, renderedCards }
