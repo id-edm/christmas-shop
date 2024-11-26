@@ -183,6 +183,8 @@ a {
     top: 60px;
     z-index: 2;
     transform: translateX(100%);
+  }
+  .nav__list.with--transition {
     transition: transform 0.5s ease-in-out;
   }
   .nav__list.burger--open {
@@ -194,7 +196,6 @@ a {
     align-items: center;
   }
   .nav__link {
-    font-weight: 600;
     font-size: 24px;
     line-height: 152%;
     letter-spacing: 0.16em;
@@ -523,7 +524,6 @@ input[type=radio]:checked + label {
 
 .gifts__card {
   width: 310px;
-  flex: 1 1 260px;
   max-width: 100%;
   min-width: 310px;
   display: flex;

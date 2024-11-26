@@ -7,6 +7,7 @@ function initBurger() {
 	function toggleClassesBurger() {
 		body.classList.toggle("scroll--stop");
 		menuBtn.classList.toggle("burger--transform");
+		menuMobile.classList.toggle("with--transition");
 		menuMobile.classList.toggle("burger--open");
 	}
 
@@ -18,6 +19,14 @@ function initBurger() {
 		element.addEventListener("click", () => {
 			toggleClassesBurger()
 		})
+	})
+
+	window.addEventListener('resize', () => {
+		if (window.innerWidth > 768.5) {
+			menuBtn.classList.remove("burger--transform");
+		menuMobile.classList.remove("with--transition");
+		menuMobile.classList.remove("burger--open");
+		}
 	})
 };
 

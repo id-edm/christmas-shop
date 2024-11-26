@@ -57,7 +57,10 @@
 		top: 60px;
 		z-index: 2;
 		transform: translateX(100%);
-		transition: transform 0.5s ease-in-out;
+		
+		&.with--transition {
+			transition: transform 0.5s ease-in-out;
+		}
 	}
 
 	.nav__list.burger--open {
@@ -71,7 +74,7 @@
 	}
 
 	.nav__link {
-		font-weight: 600;
+		// font-weight: 600;
 		font-size: 24px;
 		line-height: 152%;
 		letter-spacing: 0.16em;
