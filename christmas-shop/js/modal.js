@@ -1,22 +1,6 @@
-import { renderedCards } from "./card.js"
-
-const categoryData = {
-	"For Work": {
-		color: "#4361ff",
-		image: "/img/gift-for-work.png",
-	},
-	"For Health": {
-		color: "#06a44f",
-		image: "/img/gift-for-health.png",
-	},
-	"For Harmony": {
-		color: "#ff43f7",
-		image: "/img/gift-for-harmony.png",
-	},
-}
+import { renderedCards, categoryData } from "./card.js"
 
 function createModal(data = renderedCards) {
-	console.log("Function createModal called with data:", data)
 	if (!data || !data.category) {
 		return null
 	}
@@ -25,14 +9,14 @@ function createModal(data = renderedCards) {
 	modal.classList.add("modal")
 	const article = document.createElement("article")
 	article.classList.add("modal__content")
-	const categoryName = categoryData[data.category]
+	const category = categoryData[data.category]
 
 	const modalCardImage = document.createElement("div")
 	modalCardImage.classList.add("modal__card-image")
 
 	const image = document.createElement("img")
 	image.classList.add("modal__image")
-	image.src = categoryName.image
+	image.src = category.image
 	image.alt = data.name
 	modalCardImage.appendChild(image)
 
@@ -45,7 +29,7 @@ function createModal(data = renderedCards) {
 	const categoryParagraph = document.createElement("p")
 	categoryParagraph.classList.add("modal__content-category")
 	categoryParagraph.textContent = data.category
-	categoryParagraph.style.color = categoryName.color
+	categoryParagraph.style.color = category.color
 
 	const title = document.createElement("h3")
 	title.classList.add("modal__content-title")
@@ -63,10 +47,54 @@ function createModal(data = renderedCards) {
 	superpowersTitle.classList.add("modal__superpowers-title")
 	superpowersTitle.textContent = "Adds superpowers to:"
 
-	const superpowersList = document.createElement("ul")
-	superpowersList.classList.add("modal__superpowers-list", "reset-list")
+	const superpowersTable = document.createElement("div")
+	superpowersTable.classList.add("modal__superpowers-table", "reset-list")
 
-	superpowers.append(superpowersTitle, superpowersList)
+	Object.entries(data.superpowers).forEach(([key, value]) => {
+		const superpowerItem = document.createElement("div")
+		superpowerItem.classList.add("superpower__item")
+
+		const blockTitle = document.createElement("div")
+		blockTitle.classList.add("superpower__left")
+
+		const superpowerName = document.createElement("div")
+		superpowerName.classList.add("superpower__name")
+		superpowerName.textContent = key.charAt(0).toUpperCase() + key.slice(1)
+		blockTitle.appendChild(superpowerName)
+
+		superpowerItem.appendChild(blockTitle)
+
+		const blockPointsSnowflake = document.createElement("div")
+		blockPointsSnowflake.classList.add("superpower__right")
+
+		const pointsValue = document.createElement("span")
+		pointsValue.classList.add("superpower__points")
+		pointsValue.textContent = value
+		blockPointsSnowflake.appendChild(pointsValue)
+
+		const snowflakes = document.createElement("div")
+		snowflakes.classList.add("superpower__snowflake")
+
+		const maxSnowflakes = 5
+		const activeSnowflakes = Math.round(
+			(parseInt(value.replace("+", ""), 10) / 500) * maxSnowflakes
+		)
+
+		for (let i = 0; i < maxSnowflakes; i++) {
+			const maxSnowflakes = document.createElement("span")
+			maxSnowflakes.classList.add("snowflake")
+			if (i < activeSnowflakes) {
+				maxSnowflakes.classList.add("snowflake--active")
+			}
+			snowflakes.appendChild(maxSnowflakes)
+		}
+
+		blockPointsSnowflake.appendChild(snowflakes)
+		superpowerItem.appendChild(blockPointsSnowflake)
+		superpowersTable.appendChild(superpowerItem)
+	})
+
+	superpowers.append(superpowersTitle, superpowersTable)
 	modalDescription.append(modalText, superpowers)
 	article.append(modalCardImage, modalDescription)
 	modal.append(article)
@@ -83,20 +111,20 @@ function createModal(data = renderedCards) {
 	article.append(closeButton)
 
 	closeButton.addEventListener("click", () => {
-		modal.classList.add("modal--hidden")
-    modal.remove();
+		modal.classList.toggle("modal--hidden")
+		modal.remove()
 	})
 
-	const giftsCardInner = document.querySelector(".gifts__card-inner");
-  giftsCardInner.appendChild(modal);
+	const giftsCardInner = document.querySelector(".gifts__card-inner")
+	giftsCardInner.appendChild(modal)
 }
 
-const btnCards = document.querySelectorAll(".gifts__card");
+const btnCards = document.querySelectorAll(".gifts__card")
 btnCards.forEach(btnCard => {
-  btnCard.addEventListener("click", () => {
-    const data = btnCard.dataset; 
-    createModal(data); 
-  });
-});
+	btnCard.addEventListener("click", () => {
+		const data = btnCard.dataset
+		createModal(data)
+	})
+})
 
 export { createModal }
