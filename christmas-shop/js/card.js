@@ -108,6 +108,10 @@ function renderGiftCardsCategory(selectedCategory) {
 	randomCards.forEach(cardData => {
 		const giftCard = createGiftCard(cardData)
 		giftsContainer.appendChild(giftCard)
+
+		giftCard.addEventListener("click", () => {
+			createModal(cardData)
+		})
 	})
 }
 
