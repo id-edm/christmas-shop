@@ -13,15 +13,15 @@ function getRandomCard(arr, size = arr.length) {
 const categoryData = {
 	"For Work": {
 		color: "#4361ff",
-		image: "/img/gift-for-work.png",
+		image: "../img/gift-for-work.png",
 	},
 	"For Health": {
 		color: "#06a44f",
-		image: "/img/gift-for-health.png",
+		image: "../img/gift-for-health.png",
 	},
 	"For Harmony": {
 		color: "#ff43f7",
-		image: "/img/gift-for-harmony.png",
+		image: "../img/gift-for-harmony.png",
 	},
 }
 
@@ -108,6 +108,10 @@ function renderGiftCardsCategory(selectedCategory) {
 	randomCards.forEach(cardData => {
 		const giftCard = createGiftCard(cardData)
 		giftsContainer.appendChild(giftCard)
+
+		giftCard.addEventListener("click", () => {
+			createModal(cardData)
+		})
 	})
 }
 
