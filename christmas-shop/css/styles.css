@@ -180,8 +180,7 @@ a {
     flex-direction: column;
     position: fixed;
     right: 0;
-    top: 60px;
-    z-index: 2;
+    top: 0px;
     transform: translateX(100%);
   }
   .nav__list.with--transition {
@@ -219,6 +218,7 @@ a {
   text-decoration: none;
   gap: 8px;
   padding: 8px 20px;
+  z-index: 2;
 }
 .header__container .logo__title {
   color: var(--dark);
