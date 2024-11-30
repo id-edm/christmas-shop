@@ -9,6 +9,7 @@ function getRandomCard(arr, size = arr.length) {
 	}
 	return shuffled.slice(0, size)
 }
+
 const categoryData = {
 	"For Work": {
 		color: "#4361ff",
@@ -28,7 +29,6 @@ function createGiftCard(data) {
 	const article = document.createElement("article")
 	article.classList.add("gifts__card")
 	const category = categoryData[data.category]
-	article.dataset.color = category.color
 
 	const cardImageDiv = document.createElement("div")
 	cardImageDiv.classList.add("gifts__card-image")
@@ -131,4 +131,4 @@ function setupTabsHandler() {
 	}
 }
 
-export { renderGiftCards, renderedCards }
+export { renderGiftCards, renderedCards, categoryData }

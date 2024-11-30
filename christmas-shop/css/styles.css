@@ -725,7 +725,7 @@ input[type=radio]:checked + label {
   width: 100%;
   height: 100%;
   background: rgba(24, 28, 41, 0.8);
-  transition: opacity 0.5s ease-in-out, transform 0.5s ease, background 0.5s ease;
+  transition: opacity 0.5s ease-in-out, transform 0.5s ease;
   opacity: 1;
   transform: scale(1);
   z-index: 1;
@@ -832,7 +832,7 @@ input[type=radio]:checked + label {
   margin-bottom: 8px;
 }
 
-.modal__superpowers-list {
+.modal__superpowers-table {
   font-family: var(--font-family-regular);
   font-weight: 400;
   font-size: 16px;
@@ -845,6 +845,11 @@ input[type=radio]:checked + label {
   justify-content: space-between;
 }
 
+.superpower__right {
+  display: flex;
+  gap: 12px;
+}
+
 .superpower__points {
   display: flex;
   align-items: center;
@@ -852,18 +857,26 @@ input[type=radio]:checked + label {
   gap: 12px;
 }
 
-.superpower-stars {
+.superpower__snowflake {
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 8px;
 }
 
-.star {
+.snowflake {
+  width: 16px;
+  height: 16px;
   display: flex;
   align-items: center;
   justify-content: center;
   flex-direction: column;
+  opacity: 0.3;
+  background-image: url(/icons/snowflake.svg);
+}
+
+.snowflake--active {
+  opacity: 1;
 }
 
 .footer__content {
