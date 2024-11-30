@@ -10,10 +10,6 @@ function initTimer() {
 
 	const newYear = new Date(Date.UTC(2025, 0, 1, 0, 0, 0));
 
-	function declineWord(num, word) {
-		return num === 1 ? word : word + "s";
-	};
-
 	function updTimer() {
 		const nowTime = new Date();
 		const newYearCountdown = newYear - nowTime;
@@ -24,13 +20,13 @@ function initTimer() {
 		const secondsLeft = Math.floor((newYearCountdown / 1000) % 60);
 
 		days.textContent = daysLeft;
-		daysText.textContent = declineWord(daysLeft, "day");
+		daysText.textContent = (daysLeft, "days");
 		hours.textContent = hoursLeft;
-		hoursText.textContent = declineWord(hoursLeft, "hour");
+		hoursText.textContent = (hoursLeft, "hours");
 		minutes.textContent = minutesLeft;
-		minutesText.textContent = declineWord(minutesLeft, "minute");
+		minutesText.textContent = (minutesLeft, "minutes");
 		seconds.textContent = secondsLeft;
-		secondsText.textContent = declineWord(secondsLeft, "second");
+		secondsText.textContent = (secondsLeft, "seconds");
 	};
 
 	updTimer();
