@@ -1,5 +1,7 @@
 import { renderedCards, categoryData } from "./card.js"
 
+const V = document.body
+
 function createModal(data = renderedCards) {
 	if (!data || !data.category) {
 		return null
@@ -10,6 +12,13 @@ function createModal(data = renderedCards) {
 	const article = document.createElement("article")
 	article.classList.add("modal__content")
 	const category = categoryData[data.category]
+
+	modal.addEventListener("click", (event) => {
+		if (event.target === modal) {
+			modal.remove();
+			toggleScrollStop(false);
+		}
+	});
 
 	const modalCardImage = document.createElement("div")
 	modalCardImage.classList.add("modal__card-image")
@@ -112,17 +121,26 @@ function createModal(data = renderedCards) {
 
 	closeButton.addEventListener("click", () => {
 		modal.classList.toggle("modal--hidden")
-		modal.remove()
+		if (modal) modal.remove();
+		toggleScrollStop(false);
 	})
 
 	const giftsCardInner = document.querySelector(".gifts__card-inner")
 	giftsCardInner.appendChild(modal)
+	toggleScrollStop(true);
+}
+
+function toggleScrollStop(state) {
+    if (state) {
+        document.body.classList.add("scroll--stop");
+    } else {
+        document.body.classList.remove("scroll--stop");
+    }
 }
 
 const btnCards = document.querySelectorAll(".gifts__card")
 btnCards.forEach(btnCard => {
 	btnCard.addEventListener("click", () => {
-		const data = btnCard.dataset
 		createModal(data)
 	})
 })
