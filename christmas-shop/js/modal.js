@@ -13,6 +13,13 @@ function createModal(data = renderedCards) {
 	article.classList.add("modal__content")
 	const category = categoryData[data.category]
 
+	modal.addEventListener("click", (event) => {
+		if (event.target === modal) {
+			modal.remove();
+			toggleScrollStop(false);
+		}
+	});
+
 	const modalCardImage = document.createElement("div")
 	modalCardImage.classList.add("modal__card-image")
 
