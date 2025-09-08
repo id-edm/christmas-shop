@@ -1,0 +1,94 @@
+.slider {
+	background-image: url("../img/bg-snow.png");
+	background-size: cover;
+	overflow: hidden;
+	background-position: center;
+	background-repeat: no-repeat;
+}
+
+.slider__content {
+	display: flex;
+	gap: 20px;
+	flex-direction: column;
+	padding: 60px 0;
+}
+
+.slider__description {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	flex-direction: column;
+	gap: 12px;
+}
+
+.slider__track {
+	display: flex;
+	gap: 20px;
+	padding: 0 0 0 82px;
+	transition: transform 0.8s ease-in-out;
+}
+
+.slide {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: 20px;
+
+	&__description {
+		font-family: var(--font-family);
+		font-weight: 600;
+		font-size: 80px;
+		text-transform: uppercase;
+		text-align: center;
+		color: var(--static-white);
+	}
+}
+
+.slide__image {
+	display: block;
+	border-radius: 20px;
+	width: 200px;
+	height: 200px;
+}
+
+.section__subtitle {
+	font-family: var(--font-family);
+	font-weight: 600;
+	font-size: 24px;
+	line-height: 152%;
+	letter-spacing: 0.16em;
+	text-transform: uppercase;
+	text-align: center;
+	color: var(--static-white);
+}
+
+.slider__btn {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	border: 1px solid var(--static-white);
+	border-radius: 20px;
+	width: 56px;
+	height: 56px;
+	stroke: var(--static-white);
+	background-color: var(--primary);
+	transition: background-color 0.3s, stroke 0.3s;
+
+	&:disabled {
+		border: 1px solid var(--static-white-40);
+		stroke: var(--static-white-40);
+		cursor: not-allowed;
+
+		&:hover {
+			background-color: var(--primary);
+			stroke: var(--static-white-40);
+		}
+	}
+}
+
+.wrapper__btn {
+	display: flex;
+	padding-right: 82px;
+	gap: 20px;
+	justify-content: end;
+}

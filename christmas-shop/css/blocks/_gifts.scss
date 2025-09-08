@@ -1,0 +1,126 @@
+.gifts {
+	background-repeat: no-repeat;
+	background-position: center;
+}
+
+.page-home-bg {
+	background-image: url("../img/bg-snow.png");
+	background-size: cover;
+	background-repeat: no-repeat;
+	background-position: center;
+}
+
+.page-gifts-bg {
+	background: url("../img/bg-garland.png");
+	background-size: contain;
+	background-repeat: no-repeat;
+	background-position: center top;
+}
+
+.gifts__content {
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+	padding: 60px 82px;
+}
+
+.gifts__description {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	gap: 12px;
+}
+
+.tabs {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: 8px;
+}
+
+input[type="radio"] {
+  display: none;
+}
+
+.tabs__title {
+	font-family: var(--font-family);
+	font-weight: 600;
+	font-size: 12px;
+	line-height: 130%;
+	letter-spacing: 0.05em;
+	text-transform: uppercase;
+	white-space: nowrap;
+	color: var(--static-white);
+	border-radius: 12px;
+	padding: 12px 20px;
+	transition: 0.3s ease;
+}
+
+input[type="radio"]:checked + label {
+  background-color:  var(--static-white-20);
+	cursor: not-allowed;
+}
+
+.gifts__card-inner {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 12px;
+}
+
+.gifts__card {
+	width: 310px;
+	// flex: 1 1 260px;
+	max-width: 100%;
+	min-width: 310px;
+	display: flex;
+	flex-direction: column;
+	border-radius: 20px;
+	background: var(--content-background);
+	transition: 0.3s ease, transform 0.15s ease-out;
+	cursor: pointer;
+}
+
+.gifts__card-image {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.image {
+	display: block;
+	width: 310px;
+	height: auto;
+}
+
+.gifts__text {
+	display: flex;
+	flex-direction: column;
+	border-radius: 20px;
+	padding: 20px;
+	gap: 8px;
+	height: 112px;
+	background: var(--static-white);
+}
+
+.gifts__content-category {
+	font-family: var(--font-family);
+	font-weight: 600;
+	font-size: 12px;
+	line-height: 130%;
+	letter-spacing: 0.05em;
+	text-transform: uppercase;
+	color: var(--tag-purple);
+}
+
+.gifts__content-title {
+	font-family: var(--font-family);
+	font-weight: 600;
+	font-size: 16px;
+	line-height: 152%;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	color: var(--dark);
+	transition: color 0.3s ease;
+}

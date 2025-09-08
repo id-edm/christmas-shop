@@ -1,0 +1,15 @@
+@use "./settings";
+@use "./variables";
+@use "./fonts";
+@use "./burger";
+
+@use "./blocks/header";
+@use "./blocks/hero";
+@use "./blocks/about";
+@use "./blocks/slider";
+@use "./blocks/gifts";
+@use "./blocks/top-scroll-btn";
+@use "./blocks/cta";
+@use "./blocks/modal";
+@use "./blocks/footer";
+@use "./blocks/media-queries";

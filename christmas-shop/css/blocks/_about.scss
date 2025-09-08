@@ -1,0 +1,70 @@
+.about {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	padding: 60px 82px;
+	background-image: url("../img/bg-snow.png");
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+
+	&__content {
+		display: flex;
+		border-radius: 20px;
+		width: 100%;
+		background: var(--static-white);
+	}
+
+	&__image {
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		flex: 1;
+		max-width: 638px;
+		border-radius: 20px;
+		overflow-x: hidden;
+	}
+
+	&__img {
+		display: block;
+	}
+
+	&__description {
+		display: flex;
+		justify-content: center;
+		align-items: flex-start;
+		flex-direction: column;
+		flex: 1;
+	}
+
+	.about__description-item {
+		display: flex;
+		flex-direction: column;
+		max-width: 540px;
+		padding-left: 60px;
+		padding-right: 60px;
+		gap: 20px;
+	}
+
+	&__title {
+		color: var(--primary);
+		text-align: start;
+	}
+
+	&__subtitle {
+		font-weight: 600;
+		font-size: 24px;
+		line-height: 149%;
+		letter-spacing: 0.16em;
+		color: var(--dark);
+		text-align: start;
+	}
+
+	&__text {
+		font-family: var(--font-family-regular);
+		font-weight: 400;
+		font-size: 16px;
+		line-height: 148%;
+		color: var(--dark);
+	}
+}

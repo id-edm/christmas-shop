@@ -1,0 +1,79 @@
+html {
+  scroll-behavior: smooth;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+	margin: 0;
+	padding: 0;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.disabled * {
+	pointer-events: none;
+	background: var(--primary-10);
+	color: var(--primary);
+}
+
+.reset-list {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.btn-reset {
+	padding: 0;
+	border: none;
+	background: transparent;
+	cursor: pointer;
+}
+
+.gifts__link {
+	border-radius: 20px;
+	padding: 20px 32px;
+	background: var(--dark);
+	font-family: var(--font-family);
+	font-weight: 600;
+	font-size: 12px;
+	line-height: 130%;
+	letter-spacing: 0.05em;
+	text-transform: uppercase;
+	text-decoration: none;
+	text-align: center;
+	color: var(--static-white);
+	transition: 0.2s ease-in-out;
+}
+
+.body {
+	font-family: var(--font-family);
+}
+
+.main {
+	background-color: var(--primary);
+  border-radius: 20px;
+}
+.container {
+	margin: 0 auto;
+	max-width: var(--container-width);
+}
+
+.container-offset {
+	margin: 0 auto;
+	padding: 0 var(--container-offset);
+	max-width: calc(var(--container-width) + (var(--container-offset) * 2));
+}
+
+.container-slider {
+	margin: 0 auto;
+	padding-left:  var(--container-offset);
+	max-width: calc(var(--container-width) + (var(--container-offset) * 2));
+}
