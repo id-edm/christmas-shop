@@ -8,11 +8,26 @@ function initTimer() {
 	const minutesText = document.querySelector(".minutes-text");
 	const secondsText = document.querySelector(".seconds-text");
 
-	const newYear = new Date(Date.UTC(2025, 0, 1, 0, 0, 0));
+	function getNextNewYearDate() {
+		const now = new Date();
+		const currentYear = now.getFullYear();
+		const newYearThisYear = new Date(Date.UTC(currentYear, 0, 1, 0, 0, 0));
+
+		return now > newYearThisYear
+			? new Date(Date.UTC(currentYear + 1, 0, 1, 0, 0, 0))
+			: newYearThisYear
+	}
+
+	let newYear = getNextNewYearDate();
 
 	function updTimer() {
 		const nowTime = new Date();
-		const newYearCountdown = newYear - nowTime;
+		let newYearCountdown = newYear - nowTime;
+
+		if (newYearCountdown <= 0) {
+			newYear = getNextNewYearDate();
+			newYearCountdown = newYear - nowTime;
+		}
 
 		const daysLeft = Math.floor(newYearCountdown / (1000 * 60 * 60 * 24));
 		const hoursLeft = Math.floor((newYearCountdown / (1000 * 60 * 60)) % 24);
